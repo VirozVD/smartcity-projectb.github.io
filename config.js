@@ -47,7 +47,7 @@ window.SITE_CONFIG = {
 	  homeLinkText: "RoadwayVR",
 	
 	  templateCredit:
-	    "This academic showcase template was developed by RoadwayVR.",
+	    "This academic showcase template was supported by RoadwayVR.",
 	
 	  templateCreditLinkText:
 	    "Learn more at RoadwayVR.com",
