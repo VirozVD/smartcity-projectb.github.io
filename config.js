@@ -1,6 +1,6 @@
 // config.js (Students edit only this file)
 window.SITE_CONFIG = {
-  pageTitle: "Academic Digital Twin Case Study | Student Showcase",
+  pageTitle: "Oshawa GO Station 3D Visualization | Student Showcase",
   homeUrl: "https://roadwayvr.com",
 
   hero: {
@@ -10,21 +10,21 @@ window.SITE_CONFIG = {
     courseTag: "SMRTTECH 4SC3",
 
     // updated tagline text (big pill)
-    tagline: "Course Project: Smart Cities and Communities",
+    tagline: "Course Project: Smart Cities and Communities | Mini Project B",
 
-    studentName: "Yohan Mohammadi",
-    program: "Program / Department",
+    studentName: "Group 5 — NextGen Transit Solutions",
+    program: "School of Engineering Practice and Technology",
     university: "McMaster University, Canada",
-    email: "dsouzv@mcmaster.ca"
+    email: ""
   },
 
   disclaimer: {
     short:
-      "Academic project for a university course. Educational purposes only. Not an official city analysis, consultation, or endorsement.",
+      "Academic smart transportation project. Educational purposes only; not an official analysis or position of any organization.",
     long:
-      "This website presents a student academic project created for coursework. Any analyses, results, and potential improvements are simulation-based and provided for educational purposes only. They do not represent official work, endorsement, or consultation for any city or agency.",
+      "This website presents a student academic project developed for SMRTTECH 4SC3. The Oshawa GO Station scene, asset dimensions, train movement and performance results are illustrative and are provided only for educational purposes. They do not represent an official analysis, approved station design, consultation, or position of any organization.",
     videoOverlaySuggestion:
-      "Academic Project · Educational Use Only · Not Official City Work"
+      "Academic Project · Educational Use Only · Not Official City or Agency Work"
   },
 
   theme: {
@@ -58,12 +58,12 @@ window.SITE_CONFIG = {
 
   intro: {
     projectTitleLabel: "Project Title",
-    projectTitle: "Development of Digital Twin of a Railway Corridor Using Unity Game Engine and SUMO Traffic Simulation",
+    projectTitle: "Integrated 3D Asset Development and 360° Railway Visualization of Oshawa GO Station (915 Bloor Street West)",
     heroVideo: "assets/video/video.mp4",
     heroVideoPoster: "",
-    heroVideoAlt: "Autoplay preview video (academic project)",
+    heroVideoAlt: "Preview of the Oshawa GO Station freight railway visualization",
     videoCaption:
-      "Autoplay preview (≈20 seconds): raw video → Traffic Simulation → Blender → Unity → Results"
+      "Final 360° visualization: 30 seconds · 4096 × 2048 · 30 FPS. Watch on YouTube: https://youtu.be/XcfaiOksfYA"
   },
 
   caseStudy: {
@@ -71,91 +71,90 @@ window.SITE_CONFIG = {
 
     backgroundTitle: "Background",
     backgroundBullets: [
-			"Global freight rail is growing and remains strategically important.",
-			"Rail carries about 18% of EU inland freight, 36% in the U.S., and 27% in India.",
-			"Road dominates many freight systems, so rail often receives less attention.",
-			"In Canada, rail accounted for 10.5% of international merchandise trade value in 2024."
+      "The study area is Oshawa GO Station at 915 Bloor Street West, Oshawa, Ontario.",
+      "The supplied RailwayVR Unity project included the terrain, railway tracks and MeshPathMover.cs script; the station, train and surrounding assets were developed by Group 5.",
+      "The project presents a contemporary 2026 freight concept with a red-and-black diesel-electric locomotive, two charcoal-grey gondola wagons, a modern station and platform, nearby buildings, vegetation and railway-boundary features.",
+      "A 3D scene and 360° video help a municipal planning audience understand how the station, train, platform and surrounding objects relate spatially, beyond what plan drawings alone can communicate."
     ],
 
     problemTitle: "Problem Statement",
     problemBullets: [
-			"Railway operations are hard to assess.",
-			"3D asset creation is time-consuming.",
-			"2D models lack immersion.",
-			"Results are difficult to communicate."
+      "The supplied terrain and railway tracks did not include a station, train or surrounding context, so a coordinated set of 13 assets had to be developed and prepared for Unity.",
+      "Individual assets needed to be assembled at a consistent, believable scale, with the platform beside the track and buildings, furniture, vegetation and fencing clear of the train path.",
+      "The locomotive and wagons needed to move together along the supplied track while maintaining alignment, spacing and platform clearance.",
+      "The completed scene needed an immersive, shareable output and a documented performance check, while making its assumptions and visual limitations clear."
     ],
 
     objectivesTitle: "Project Objectives",
     objectivesBullets: [
-			"Simulate train scheduling, signaling, and capacity in SUMO.",
-			"Create 3D digital assets using generative AI and blender.",
-			"Create 3D rail environment and VR video in Unity.",
-			"Present results in different styles through KPIs, figures, and a showcase website."
+      "Prepare and document 13 contemporary 3D assets (A01–A13), and make them ready for use in Unity.",
+      "Assemble the assets in the supplied Oshawa GO corridor and animate the A01 locomotive with two A02 wagons along the track.",
+      "Evaluate rendering performance, produce and verify a 360° video, and communicate what the visualization can and cannot show a planning audience."
     ]
   },
 
   overview: {
-    title: "Methodology",
+    title: "Project Workflow",
     steps: [
       {
-        title: "Step 1: Train Scheduling and Signaling (SUMO Simulation)",
-				text: "Build the rail network and test routing, signaling, and timetables.",
+        title: "Step 1: Oshawa GO Study Area and Project Setup",
+        text: "Use the supplied RailwayVR terrain and track as the base, retaining their alignment and working within the Oshawa GO study boundary.",
         image: "assets/img/image2.jpg"
       },
       {
-				title: "Step 2: Digital Twin Assets Developement (Blender)",
-				text: "Create a 3D railway assets using generative AI and blender.",
+        title: "Step 2: 3D Asset Development and Preparation (Blender)",
+        text: "Develop the 13 coordinated assets using concept imagery and 3D generation tools, then check scale, orientation, mesh detail and textures before FBX export.",
         image: "assets/img/image3.jpg"
       },
       {
-				title: "Step 3: Immersive VR Visualization (Unity)",
-				text: "Create a 3D railway scene and produce a VR 360-degree video.",
+        title: "Step 3: Unity Environment Assembly and Train Movement",
+        text: "Import and position the station, platform, buildings and other assets, then move the locomotive and two matching wagons along the supplied track.",
         image: "assets/img/image4.jpg"
       },
       {
-				title: "Step 4: Results & Communication (Figures + Showcase Website)",
-				text: "Summarize results using figures, KPIs, and the showcase website.",
+        title: "Step 4: Performance Check and 360° Output",
+        text: "Compare rendering with shadows enabled and disabled, record the final 360° video, and verify spherical playback after upload.",
         image: "assets/img/image5.jpg"
       }
     ]
   },
 
   implementation: {
-    title: "Methodology Steps (Demo Modules)",
+    title: "Project Workflow (Demo Modules)",
     modules: [
       {
-        title: "Module 1: Train Scheduling & Signaling (SUMO)",
+        title: "Module 1: Study Area and Supplied Railway Project",
         bullets: [
-				  { text: "Build a simulated rail network in SUMO with train routing and maximum operating speed." },
-          { text: "Design fixed-block rail signals and define station stops along the corridor." },
-          { text: "Configure timetable, scheduled departures, running time, dwell time, and headway." }
+          { text: "Use the RailwayVR Unity project supplied for the study, including its existing terrain, railway tracks and MeshPathMover.cs script." },
+          { text: "Keep the terrain and track alignment unchanged and place all new assets within the Oshawa GO Station study area at 915 Bloor Street West." },
+          { text: "Treat the scene as a proposed visualization concept; the supplied terrain and track accuracy were not independently verified." }
         ],
         image: "assets/img/image2.jpg"
       },
       {
-        title: "Module 2: Digital Twin Assets Developement (Blender)",
+        title: "Module 2: 3D Asset Development and Preparation (Blender)",
         bullets: [
-          { text: "Generative AI: use Meshy.ai tool to develop different assets." },
-          { text: "From generative AI to belnder." },
-          { text: "Preprocessing assets in Blender ." }
+          { text: "Develop the coordinated set of 13 assets (A01–A13), using Google Gemini for concept imagery and Meshy.ai to assist with 3D asset generation." },
+          { text: "Prepare the FBX models and textures in Blender, checking orientation, origin, scale and applied transforms before export." },
+          { text: "Reduce the A01 locomotive mesh from 231,382 to 9,894 triangles (about a 95.7% reduction) to make it more suitable for the real-time scene." }
         ],
         image: "assets/img/image3.jpg"
       },
       {
-        title: "Module 3: Immersive VR Visualization (Unity)",
+        title: "Module 3: Unity Environment Assembly and Train Movement",
         bullets: [
-				  { text: "Develop a 3D railway environment including stations, buildings, trees, and rolling stock." },
-          { text: "Configure visualization fundamentals: lighting, camera position, time of day, and scene composition." },
-          { text: "Produce a VR 360-degree video output for immersive presentation and portfolio use." }
+          { text: "Import all 13 assets into the supplied Unity project and arrange the station, raised platform, surrounding buildings, vegetation, furniture, fence and warning sign around the track." },
+          { text: "Group one A01 locomotive with two A02 gondola wagons and move the consist along the supplied path using MeshPathMover.cs at an illustrative speed setting of 30 m/s." },
+          { text: "Inspect wheel-to-rail alignment, wagon spacing, platform clearance and object placement; the train movement uses a fixed path and does not model traction, braking or coupling physics." }
         ],
         image: "assets/img/image4.jpg"
       },
       {
-        title: "Module 4: Results & Communication",
+        title: "Module 4: Rendering Optimization and 360° Visualization",
         bullets: [
-          { text: "Dashboard or plot set: KPI cards, bar charts, and/or time series." },
-          { text: "Scenario story: what changed, what improved, and what tradeoffs appeared." },
-          { text: "Limitations + next steps: what data would strengthen confidence." }
+          { text: "Compare the Unity Game view with shadows enabled and disabled at 4096 × 2048 on an AMD Ryzen 5 2600X, Radeon RX 580 and 16 GB RAM system." },
+          { text: "Record the 360° output using Unity Recorder: 4096 × 2048, 30 FPS, 30 seconds, Cube Map Size 2048, stereo off and H.264 MP4 at High quality." },
+          { text: "Add 360° metadata, upload the video to YouTube as an unlisted video, and verify that spherical playback works by changing the viewing direction." }
         ],
         image: "assets/img/image5.jpg"
       }
@@ -163,47 +162,53 @@ window.SITE_CONFIG = {
   },
 
 	results: {
-			title: "Results & Potential Improvements",
+			title: "Results & Optimization Analysis",
 			subtitle:
-				"Train schedule simulation outputs across two scenarios showing arrivals, departures, and dwell time across four stations. Results are for educational purposes only.",
+				"One Unity performance trial compared shadows enabled and disabled on an AMD Ryzen 5 2600X and Radeon RX 580 system with 16 GB RAM, using a 4096 × 2048 Game view. The final 30-second 360° video was recorded at 30 FPS.",
 
 			charts: {
 				left: {
-					title: "Scenario 1 — Train Schedule: Arrivals, Departures & Dwell Time",
+					title: "Before Optimization — Shadows Enabled",
 					src: "assets/img/image6.jpg",
-					alt: "Scenario 1 train schedule chart showing arrivals and departures across S1 to S4"
+					alt: "Unity Game view Stats before optimization with shadows enabled: 6.3 million Tris and 8.5 FPS"
 				},
 				right: {
-					title: "Scenario 2 — Train Schedule: Arrivals, Departures & Dwell Time",
+					title: "After Optimization — Shadows Disabled",
 					src: "assets/img/image7.jpg",
-					alt: "Scenario 2 train schedule chart showing arrivals and departures across S1 to S4"
+					alt: "Unity Game view Stats after optimization with shadows disabled: 1.4 million Tris and 75.4 FPS"
 				}
 			},
 
 			discussionTitle: "Discussion",
 			discussionBullets: [
-				"Scenario 1 provides a stable baseline timetable with consistent station dwell and smooth train progression.",
-				"Scenario 2 applies a delay at S2, which then propagates to downstream stations.",
-				"Delay effects grow across frequency levels, with major increases in arrival and departure times at S3 and S4.",
-				"S1 is only slightly affected, while downstream stations absorb most of the disruption.",
-				"This demonstrates the importance of recovery time, dwell management, and operational control in rail scheduling."
+				"With shadows enabled, Unity Stats showed 6.3 million Tris and a displayed frame rate of 8.5 FPS.",
+				"With shadows disabled, Stats showed 1.4 million Tris and 75.4 FPS: a 77.8% reduction in Tris and an approximately 8.9-fold increase in displayed frame rate.",
+				"The comparison used the same computer, Game view resolution and camera view, with similar train positions; turning shadows off was the only setting changed.",
+				"The performance gain came with a visual trade-off: removing shadows reduced depth cues that help anchor the train, platform and buildings to the ground.",
+				"The shadow-disabled setting was selected for the final scene because it made real-time inspection more practical. These results apply only to this scene, computer and single trial.",
+				"The final output is a 30-second, 4096 × 2048, 30 FPS 360° video. Spherical playback was verified after the video was uploaded to YouTube: https://youtu.be/XcfaiOksfYA."
 			]
 		},
 
   team: {
     title: "Team & Acknowledgments",
     subtitle:
-      "This section clarifies academic context, roles, tools, and sources. Clear attribution improves credibility and shows ethical data handling.",
+      "Group 5 — NextGen Transit Solutions. Member contributions are listed from the report appendix; the project was completed for SMRTTECH 4SC3 at McMaster University.",
 
     members: [
-      { name: "Your Name", role: "Rail Scheduling & Signaling + Digital Twin I, Immersive VR Visualization + Results & Communication" }
+      { name: "Viroz D'Souza", role: "Assets A01–A04; asset development and integration; scene arrangement and scaling; Abstract, Introduction and Literature Review." },
+      { name: "Rumi Alkhani", role: "Assets A05–A07; terrain and track setup; integration and placement of A05–A07; Methodology." },
+      { name: "Samuel Rosales", role: "Assets A11–A13; train movement setup and configuration; coordination of train animation; Results and Analysis." },
+      { name: "Oliver Naurse", role: "Assets A08–A10; lighting adjustments; final 360° video recording and export; Conclusions and Recommendations." }
     ],
 
     acknowledgments: [
-      "Workshop: Railway Engineering",
-      "Institution: RoadwayVR University",
-      "Instructor: Ahmad Mohammadi",
-      "Tools: SUMO, Blender, Unity, Python"
+      "Project team: Group 5 — NextGen Transit Solutions",
+      "Institution: School of Engineering Practice and Technology, McMaster University",
+      "Course: SMRTTECH 4SC3 — Smart Cities and Communities (Mini Project B)",
+      "Tools: Google Gemini, Meshy.ai, Blender, Unity 6000.3.13f1 and Unity Recorder; supplied RailwayVR terrain, tracks and MeshPathMover.cs script",
+      "AI-use disclosure: Gemini supported concept imagery, Meshy.ai supported 3D asset generation, and Claude assisted with report structure and research. The group reviewed and integrated the final assets and is responsible for the reported implementation and results.",
+      "Final 360° visualization: https://youtu.be/XcfaiOksfYA"
     ],
 
     repoLabel: "Project Repository",
