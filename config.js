@@ -13,9 +13,9 @@ window.SITE_CONFIG = {
     tagline: "Course Project: Smart Cities and Communities | Mini Project B",
 
     studentName: "Group 5 — NextGen Transit Solutions",
-    program: "School of Engineering Practice and Technology",
+    program: "Automation Engineering / Engineering",
     university: "McMaster University, Canada",
-    email: ""
+    email: "naruseo@mcmaster.ca"
   },
 
   disclaimer: {
