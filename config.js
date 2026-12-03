@@ -15,7 +15,7 @@ window.SITE_CONFIG = {
     studentName: "Group 5 — NextGen Transit Solutions",
     program: "Automation Engineering / Engineering",
     university: "McMaster University, Canada",
-    email: "naruseo@mcmaster.ca"
+    email: "dsouz2@mcmaster.ca"
   },
 
   disclaimer: {
