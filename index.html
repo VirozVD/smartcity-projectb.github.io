@@ -1376,7 +1376,7 @@
         scene.add(new THREE.Mesh(geometry, new THREE.MeshBasicMaterial({ map: texture })));
 
         // ---- View state ----
-        const startYaw = Number(cfg.startYaw) || 0;     // degrees, optional in config.js
+        const startYaw = Number(cfg.startYaw) || 180;     // degrees, optional in config.js
         const startPitch = Number(cfg.startPitch) || 0; // degrees, optional in config.js
         let lon = startYaw, lat = startPitch;
         let dragging = false, interacted = false;
