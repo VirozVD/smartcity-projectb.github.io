@@ -170,7 +170,7 @@ window.SITE_CONFIG = {
 				left: {
 					title: "Before Optimization — Shadows Enabled",
 					src: "assets/img/image6.jpg",
-					alt: "Unity Game view Stats before optimization with shadows enabled: 6.3 million Tris and 8.5 FPS"
+					alt: "Unity Game view Stats before optimization with shadows enabled: 6.2 million Tris and 8.5 FPS"
 				},
 				right: {
 					title: "After Optimization — Shadows Disabled",
@@ -181,7 +181,7 @@ window.SITE_CONFIG = {
 
 			discussionTitle: "Discussion",
 			discussionBullets: [
-				"With shadows enabled, Unity Stats showed 6.3 million Tris and a displayed frame rate of 8.5 FPS.",
+				"With shadows enabled, Unity Stats showed 6.2 million Tris and a displayed frame rate of 8.5 FPS.",
 				"With shadows disabled, Stats showed 1.4 million Tris and 75.4 FPS: a 77.8% reduction in Tris and an approximately 8.9-fold increase in displayed frame rate.",
 				"The comparison used the same computer, Game view resolution and camera view, with similar train positions; turning shadows off was the only setting changed.",
 				"The performance gain came with a visual trade-off: removing shadows reduced depth cues that help anchor the train, platform and buildings to the ground.",
